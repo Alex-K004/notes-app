@@ -1,0 +1,49 @@
+.note-card {
+  background: white;
+  border-radius: 8px;
+  padding: 15px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.note-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.note-content {
+  flex: 1;
+  margin-right: 15px;
+}
+
+.note-content p {
+  margin: 0 0 10px 0;
+  line-height: 1.5;
+}
+
+.note-content small {
+  color: #888;
+  font-size: 12px;
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  color: #f44336;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 0 8px;
+  transition: color 0.3s;
+}
+
+.delete-btn:hover:not(:disabled) {
+  color: #d32f2f;
+}
+
+.delete-btn:disabled {
+  color: #ffcdd2;
+  cursor: not-allowed;
+}
